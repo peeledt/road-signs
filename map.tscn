@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3 uid="uid://dw64cqt4ggl2u"]
+
+[ext_resource type="PackedScene" uid="uid://b7mibqyv4e4ew" path="res://car.tscn" id="1_c7s6e"]
+[ext_resource type="PackedScene" uid="uid://dhwtono7xfpa0" path="res://stop_sign.tscn" id="2_wijl4"]
+
+[node name="Map" type="Node2D"]
+
+[node name="Car" parent="." instance=ExtResource("1_c7s6e")]
+position = Vector2(151, 202)
+scale = Vector2(1.02391, 1)
+
+[node name="StopSign" parent="." instance=ExtResource("2_wijl4")]
+unique_name_in_owner = true
+position = Vector2(916, 240)
+scale = Vector2(-0.61434, -0.272474)

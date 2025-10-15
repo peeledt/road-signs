@@ -1,0 +1,20 @@
+[gd_scene load_steps=4 format=3 uid="uid://dhwtono7xfpa0"]
+
+[ext_resource type="Texture2D" uid="uid://d4f122td5lesi" path="res://sprites/help.jpeg" id="1_0e110"]
+[ext_resource type="Script" uid="uid://b5858o3rc3n3f" path="res://scripts/stopsign/stop_sign.gd" id="1_jye4b"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jye4b"]
+
+[node name="StopSign" type="Area2D"]
+scale = Vector2(-0.0114566, -0.0269271)
+script = ExtResource("1_jye4b")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+scale = Vector2(37.9747, -23.5306)
+shape = SubResource("RectangleShape2D_jye4b")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(-1.62106, -1.23558)
+texture = ExtResource("1_0e110")
+
+[connection signal="area_entered" from="." to="." method="_object_entered_sign"]
